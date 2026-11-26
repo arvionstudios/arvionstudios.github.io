@@ -52,7 +52,7 @@
 <p>Premium subscriptions and the lifetime purchase are processed by Google Play. We do not receive your payment card or billing details. Google Play only tells the app whether Premium is active. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the Google Play Terms of Service.</p>
 
 <h2>4. Daily puzzle leaderboard</h2>
-<p>When the online leaderboard is available, it uses Google Play Games Services. If you take part, your Play Games player name and your daily score (correct answers and time) are shown to other players on the leaderboard. This is handled by Google under its privacy policy. You can manage your Play Games profile in the Google Play Games app.</p>
+<p>The daily puzzle leaderboard uses Google Firebase (Firebase Authentication and Cloud Firestore). When you finish the daily puzzle, the app signs in anonymously and stores a random anonymous ID, the player name you choose in the app and your daily score (correct answers and time). Your player name and score are shown to other players on the leaderboard. No email, phone number or real name is collected. Firebase is operated by Google under its privacy policy. To have your leaderboard data deleted, contact us at the address below.</p>
 
 <h2>5. Notifications</h2>
 <p>Reminders are scheduled locally on your device. No data is sent anywhere to deliver them, and you can turn them off in the app or in Android settings.</p>
@@ -90,7 +90,7 @@
 <p>Premium abonelik ve ömür boyu satın alma Google Play tarafından işlenir. Kart veya fatura bilgileriniz bize ulaşmaz; Google Play uygulamaya yalnızca Premium'un etkin olup olmadığını bildirir.</p>
 
 <h2>4. Günün bulmacası sıralaması</h2>
-<p>Çevrimiçi sıralama kullanıma açıldığında Google Play Games Hizmetleri'ni kullanır. Katılırsanız Play Games oyuncu adınız ve günlük skorunuz (doğru sayısı ve süre) sıralamada diğer oyunculara gösterilir.</p>
+<p>Günün bulmacası sıralaması Google Firebase'i (Firebase Authentication ve Cloud Firestore) kullanır. Günün bulmacasını bitirdiğinizde uygulama anonim olarak oturum açar; rastgele bir anonim kimlik, uygulamada seçtiğiniz oyuncu adı ve günlük skorunuz (doğru sayısı ve süre) saklanır. Oyuncu adınız ve skorunuz sıralamada diğer oyunculara gösterilir. E-posta, telefon numarası ya da gerçek ad toplanmaz. Firebase, Google tarafından kendi gizlilik politikasına göre işletilir. Sıralama verilerinizin silinmesi için aşağıdaki adresten bize yazabilirsiniz.</p>
 
 <h2>5. Bildirimler</h2>
 <p>Hatırlatmalar cihazınızda yerel olarak planlanır; bunun için hiçbir yere veri gönderilmez.</p>
